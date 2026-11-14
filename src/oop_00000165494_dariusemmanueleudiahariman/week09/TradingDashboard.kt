@@ -9,4 +9,7 @@ fun main() {
         TradeLog("SOLUSDT", "LONG", 10, -12.7, "CLOSED"),
         TradeLog("BTCUSDT", "LONG", 20, 4.0, "OPEN")
         )
+
+    // 1st Pipeline
+    val closedTrades = tradeHistory.filter { it.status == "CLOSED" }
 }
