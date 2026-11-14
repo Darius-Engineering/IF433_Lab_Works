@@ -38,6 +38,6 @@ fun main() {
     println("=== CRYPTO TRADING DASHBOARD ===")
     topPerformersString.forEach { println(it) }
     worstPerformersString.forEach { println(it) }
-
+    println("Unique Pairs: ${uniquePairs}")
     //CP20 tested, output is as required.
 }
