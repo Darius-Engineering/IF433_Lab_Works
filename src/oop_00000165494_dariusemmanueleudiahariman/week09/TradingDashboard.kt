@@ -18,4 +18,9 @@ fun main() {
 
     // 3rd Pipeline
     val losingTrades = closedTrades.filter { it.roe <= 0 }
+
+    // 4th Pipeline
+    val topPerformersString = winningTrades
+        .sortedByDescending { it.roe }
+        .map{ "WIN [${it.pair} - ${it.position}]: +${it.roe}% ROE (lev: ${it.leverage}x)" }
 }
