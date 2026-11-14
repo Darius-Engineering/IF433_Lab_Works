@@ -39,5 +39,6 @@ fun main() {
     topPerformersString.forEach { println(it) }
     worstPerformersString.forEach { println(it) }
     println("Unique Pairs: ${uniquePairs}")
-    //CP20 tested, output is as required.
+    //CP20 tested, output is as required
+    //Rerun test for CP20, output is now correct with the uniquepairs showing
 }
