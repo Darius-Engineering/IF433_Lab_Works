@@ -23,4 +23,10 @@ fun main() {
     val topPerformersString = winningTrades
         .sortedByDescending { it.roe }
         .map{ "WIN [${it.pair} - ${it.position}]: +${it.roe}% ROE (lev: ${it.leverage}x)" }
+
+    //5th Pipeline
+    val worstPerformersString = losingTrades
+        .sortedBy { it.roe }
+        .map { "LOSS [${it.pair} - ${it.position}]: ${it.roe}% ROE (lev: ${it.leverage}x)" }
+
 }
