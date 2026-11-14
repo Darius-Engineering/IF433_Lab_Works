@@ -2,4 +2,7 @@ package oop_00000165494_dariusemmanueleudiahariman.week10
 
 fun main() {
     val coinRepo = WalletRepository<Coin>()
+    coinRepo.add(Coin("BTC", 10.0))
+    coinRepo.add(Coin("ETH", 12.5))
+    coinRepo.add(Coin("USDT", 15.0))
 }
