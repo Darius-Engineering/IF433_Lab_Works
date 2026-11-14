@@ -15,4 +15,7 @@ fun main() {
 
     // 2nd Pipeline
     val winningTrades = closedTrades.filter { it.roe > 0 }
+
+    // 3rd Pipeline
+    val losingTrades = closedTrades.filter { it.roe <= 0 }
 }
