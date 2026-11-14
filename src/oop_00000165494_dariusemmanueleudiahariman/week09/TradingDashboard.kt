@@ -1,0 +1,12 @@
+package oop_00000165494_dariusemmanueleudiahariman.week09
+
+fun main() {
+    val tradeHistory = listOf(
+        TradeLog("BTCUSDT", "LONG", 20, 15.5, "CLOSED"),
+        TradeLog("ETHUSDT", "SHORT", 10, -5.2, "CLOSED"),
+        TradeLog("BTCUSDT", "SHORT", 15, 8.3, "CLOSED"),
+        TradeLog("ETHUSDT", "LONG", 25, 22.1, "CLOSED"),
+        TradeLog("SOLUSDT", "LONG", 10, -12.7, "CLOSED"),
+        TradeLog("BTCUSDT", "LONG", 20, 4.0, "OPEN")
+        )
+}
