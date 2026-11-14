@@ -29,4 +29,8 @@ fun main() {
         .sortedBy { it.roe }
         .map { "LOSS [${it.pair} - ${it.position}]: ${it.roe}% ROE (lev: ${it.leverage}x)" }
 
+    //additional pipeline
+    val uniquePairs = tradeHistory
+        .map { it.pair }
+        .toSet()
 }
