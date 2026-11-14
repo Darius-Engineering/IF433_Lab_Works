@@ -12,4 +12,7 @@ fun main() {
 
     // 1st Pipeline
     val closedTrades = tradeHistory.filter { it.status == "CLOSED" }
+
+    // 2nd Pipeline
+    val winningTrades = closedTrades.filter { it.roe > 0 }
 }
