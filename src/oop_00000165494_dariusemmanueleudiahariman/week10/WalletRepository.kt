@@ -8,4 +8,10 @@ class WalletRepository<T> {
     fun getAll(): List<T> {
         return items
     }
+
+    fun FindByName(name: String): T? {
+        return items.find { item ->
+            item is Coin && item.name.equals(name, ignoreCase = true)
+        }
+    }
 }
