@@ -18,6 +18,8 @@ fun dispenseKibble(requestedGram: Int, availableGram: Int, isJammed: Boolean): I
 
 fun main() {
     var currentKibbleStock = 50
+
+    println("\n=== JM 1 ===")
     try {
         dispenseKibble(requestedGram = 80, availableGram = currentKibbleStock, isJammed = false)
     } catch (e: DispenserJamException) {
@@ -26,5 +28,7 @@ fun main() {
         println("Dispenser is Empty. ${e.message}")
     } catch (e: Exception) {
         println("Error.")
-    } 
+    } finally {
+        println("Siklus pengecekan dispenser pagi selesai.")
+    }
 }
