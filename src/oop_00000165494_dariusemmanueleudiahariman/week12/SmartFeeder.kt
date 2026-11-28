@@ -40,3 +40,5 @@ fun main() {
         println("Peringatan ke Pemilik: ${error.message}")
     }
 }
+
+//test run finished CP20
