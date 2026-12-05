@@ -12,7 +12,7 @@ fun main() {
     writer.close()
     println("Proses penulisan unsafe selesai.")
 
-    println("=== TEST SAFE RESOURCE HANDLING ===")
+    println("\n=== TEST SAFE RESOURCE HANDLING ===")
     val safeFile = File("safe_logs.txt")
 
     safeFile.printWriter().use { out ->
@@ -20,5 +20,12 @@ fun main() {
             out.println("Safe Log entry #$i: System status OK.")
         }
     }
-    println("100 baris log berhasil di-generate dengan sangat aman")
+    println("100 baris log berhasil di-generate dengan sangat aman.")
+
+    println("\n=== TEST BUFFERED READER ===")
+    safeFile.bufferedReader().use { reader ->
+        reader.lineSequence().take(5).forEach { line ->
+            println("Stream Read: $line")
+        }
+    }
 }
